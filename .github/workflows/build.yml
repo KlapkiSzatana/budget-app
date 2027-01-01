@@ -18,7 +18,7 @@ jobs:
         include:
           - os: windows-latest
             artifact_name: BudgetApp_Setup.exe
-          - os: macos-14
+          - os: macos-latest
             artifact_name: BudgetApp_macos.dmg
           - os: ubuntu-22.04
             artifact_name: BudgetApp_linux.tar.gz

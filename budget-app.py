@@ -101,7 +101,7 @@ class BudgetApp(QMainWindow):
 
         ly = self.settings.value("last_year", type=int)
         lm = self.settings.value("last_month", type=int)
-        if ly and lm is not None:
+        if ly == now.year and lm is not None and 1 <= lm <= 12:
             self.current_year = ly
             self.current_month = lm
 

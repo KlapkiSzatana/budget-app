@@ -1,6 +1,6 @@
 # Maintainer: KlapkiSzatana
 pkgname=budget-app
-pkgver=1.4.1
+pkgver=1.4.2
 pkgrel=1
 pkgdesc="Zarządzanie Budżetem Domowym"
 arch=('any')
@@ -20,8 +20,8 @@ source=("budget-app.py"
         "budget_sync.py")
 
 # Sumy kontrolne wygenerujesz potem komendą updpkgsums
-sha256sums=('00539a84cef049c1d3cb5c403514f849979146eed46fa2c1a8e939ada2cb1453'
-            'aacdd332faaea2c893f51ee9183c477a20a8583dc899b542a924fc4447f66407'
+sha256sums=('42cb0ad6c15ab2971b177eb7de3cb7a730aa131ee7e69e4bd84a9ef9dd9d2247'
+            'bc731271800d75b7ca7609a15ad35f9a1f0628ed9302e5befba6693071374433'
             '56f95665746e7ee8fe4a8448935fe333fc4c6282189aa8fedc0b1cf001291bf4'
             '165c1b14bd073429445653e92eaacbebafada4b7ddb4006c0a067efa850f79ad'
             'e64e708372afba558a753b3902711b0481e5f75ab7be00040f75e3a61136b6d7'
